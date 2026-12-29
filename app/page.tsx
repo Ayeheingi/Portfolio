@@ -7,7 +7,7 @@ const projects = [
   {
     number: "01", title: "Kanji Sakura", type: "漢字学習アプリ",
     description: "Next.js と TypeScript を使用して開発している漢字学習アプリです。漢字の意味や読み方を学べるフラッシュカード機能とクイズ機能を実装しています。",
-    stack: ["Next.js", "TypeScript"], image: "/images/projects/kanji-sakura.png", imageAlt: "Kanji Sakuraの漢字学習画面",
+    stack: ["Next.js", "TypeScript"], image: "/images/projects/kanji-sakura.webp", imageAlt: "Kanji Sakuraの漢字学習画面",
     repository: "https://github.com/Ayeheingi/kanji-sakura", live: "https://kanji-sakura.vercel.app", tone: "violet",
     responsibility: "画面設計・レスポンシブ対応・学習フローの実装",
     learned: "TypeScriptでの型設計と、使いやすい学習体験の組み立て方を学びました。",
@@ -48,7 +48,7 @@ export default function HomePage() {
           <summary>メニュー</summary>
           <div><a href="#about">このサイトについて</a><a href="#profile">プロフィール</a><a href="#work">制作物</a><a href="#skills">スキル</a><a href="#contact">お問い合わせ</a></div>
         </details>
-        <a className={styles.headerCta} href="mailto:w25002@gmail.com">お問い合わせ <span>↗</span></a>
+        <a className={styles.headerCta} href="mailto:theingiaye2026@gmail.com">お問い合わせ <span>↗</span></a>
       </header>
 
       <section className={styles.hero}>
@@ -58,7 +58,7 @@ export default function HomePage() {
           <p className={styles.intro}>人の役に立つWebシステムやサービスを作る、フルスタックエンジニアを目指しています。</p>
           <div className={styles.heroActions}><a className={styles.primaryButton} href="#work">制作物を見る <span>↓</span></a><a className={styles.textLink} href="https://github.com/Ayeheingi" target="_blank" rel="noreferrer">ソースコードを見る ↗</a></div>
         </div>
-        <div className={styles.heroPhoto}><Image src={`${basePath}/images/hero-study-desk.png`} alt="沖縄の明るい窓辺にあるWebプログラミング学習デスク" fill priority sizes="(max-width: 820px) 100vw, 50vw" /></div>
+        <div className={styles.heroPhoto}><Image src={`${basePath}/images/hero-study-desk.webp`} alt="沖縄の明るい窓辺にあるWebプログラミング学習デスク" fill priority sizes="(max-width: 820px) 100vw, 50vw" /></div>
       </section>
 
       <section className={styles.about} id="about">
@@ -72,7 +72,7 @@ export default function HomePage() {
       </section>
 
       <section className={styles.work} id="work">
-        <div className={styles.sectionTop}><div><p className={styles.sectionNumber}>制作物</p><h2>制作したWebサイト。</h2></div><p>学んだ技術を使い、実際に動くWebサイトやアプリケーションの制作に取り組んでいます。</p></div>
+        <div className={styles.sectionTop}><div><p className={styles.sectionNumber}>制作物</p><h2>制作した<span className={styles.keep}>Webサイト。</span></h2></div><p>学んだ技術を使い、実際に動くWebサイトやアプリケーションの制作に取り組んでいます。</p></div>
         <div className={styles.projectGrid}>{projects.map((project) => <article className={`${styles.project} ${styles[project.tone]}`} key={project.title}><div className={styles.projectVisual}><span className={styles.projectNumber}>{project.number}</span><Image src={`${basePath}${project.image}`} alt={project.imageAlt} fill sizes="(max-width: 820px) 100vw, 50vw" className={styles.projectImage} /></div><p className={styles.projectType}>{project.type}</p><h3>{project.title}</h3><p className={styles.projectDescription}>{project.description}</p><dl className={styles.projectDetails}><div><dt>担当</dt><dd>{project.responsibility}</dd></div><div><dt>学んだこと</dt><dd>{project.learned}</dd></div></dl><div className={styles.tags}>{project.stack.map((item) => <span key={item}>{item}</span>)}</div><div className={styles.projectLinks}><a href={project.repository} target="_blank" rel="noreferrer">ソースコード ↗</a>{project.live && <a href={project.live} target="_blank" rel="noreferrer">サイトを見る ↗</a>}</div></article>)}</div>
       </section>
 
@@ -90,7 +90,7 @@ export default function HomePage() {
       </section>
 
       <section className={styles.contact} id="contact">
-        <p className={styles.contactLabel}>お問い合わせ</p><h2>Webエンジニアへの<br /><em>第一歩を探しています。</em></h2><p className={styles.contactLead}>現在Webプログラミングを学んでおり、未経験から成長できる機会を探しています。採用やインターンシップについて、お気軽にご連絡ください。</p><dl className={styles.jobFacts}><div><dt>希望職種</dt><dd>Webエンジニア</dd></div><div><dt>希望勤務地</dt><dd>日本国内</dd></div><div><dt>言語</dt><dd>ミャンマー語・日本語</dd></div></dl><a href="mailto:w25002@gmail.com">メールを送る <span>↗</span></a><small>w25002@gmail.com</small>
+        <p className={styles.contactLabel}>お問い合わせ</p><h2>Webエンジニアへの<br /><em>第一歩を探しています。</em></h2><p className={styles.contactLead}>現在Webプログラミングを学んでおり、未経験から成長できる機会を探しています。採用やインターンシップについて、お気軽にご連絡ください。</p><dl className={styles.jobFacts}><div><dt>希望職種</dt><dd>Webエンジニア</dd></div><div><dt>希望勤務地</dt><dd>日本国内</dd></div><div><dt>言語</dt><dd>ミャンマー語・日本語</dd></div></dl><a href="mailto:theingiaye2026@gmail.com">メールを送る <span>↗</span></a><small>theingiaye2026@gmail.com</small>
       </section>
       <footer className={styles.footer}><p>© 2026 AYE THEINGI</p><p>沖縄でWebプログラミングを勉強中</p><a href="#top">ページ上部へ ↑</a></footer>
     </main>
